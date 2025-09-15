@@ -48,5 +48,5 @@ cron.schedule('0 0 1 * *', () => {
 const PORT = process.env.PORT || 5000;
 
 // Server ko start karna aur console par message dikhana
-app.listen(PORT, () => console.log(`Server port ${PORT} par shuru ho gaya hai`));
+app.listen(PORT, () => console.log(`Server port ${PORT} Started`));
 
