@@ -1,0 +1,18 @@
+/* Yeh file poori website par laagoo hone waale basic styles rakhti hai */
+
+body {
+  margin: 0;
+  /* Humne 'Poppins' font ko index.html me add kiya tha, aur yahan use istemaal kar rahe hain */
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Yeh code ko sundar dikhane ke liye hai */
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
